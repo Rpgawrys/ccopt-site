@@ -1,0 +1,5 @@
+# Allowlist: this public repo may only ever hold the web pages.
+*
+!.gitignore
+!*.html
+!*.css
